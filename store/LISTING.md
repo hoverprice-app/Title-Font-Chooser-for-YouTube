@@ -4,7 +4,7 @@ Copy these into the Developer Dashboard.
 
 ## Store listing
 
-**Name** (from manifest): Change youtube font
+**Name** (from manifest): Title Font Chooser for YouTube
 
 **Summary** (from manifest description, max 132 chars):
 Choose the font for YouTube titles: YouTube Sans, Roboto or YouTube Marquee.
@@ -24,6 +24,8 @@ Privacy
 • No analytics and no data collection
 • Only YouTube Sans needs a download, from Google Fonts
 • Runs only on youtube.com and youtube-nocookie.com
+
+Not affiliated with or endorsed by YouTube.
 
 Open source: https://github.com/rajitha302/change-youtube-font
 
