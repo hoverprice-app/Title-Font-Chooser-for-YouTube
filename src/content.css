@@ -1,0 +1,25 @@
+/* Backup for content.js, in case YouTube loads "YouTube Marquee" another way. */
+html[data-change-youtube-font="sans"] :is(
+  ytd-watch-metadata h1,
+  ytd-watch-metadata h1 yt-formatted-string,
+  .ytPlayerOverlayVideoDetailsRendererTitle,
+  .ytVideoTitleHeaderViewModelTitle,
+  .ytShelfHeaderLayoutTitleTypography
+) {
+  font-family: "YouTube Sans", "Roboto", "Arial", sans-serif !important;
+  font-variation-settings: normal !important;
+}
+
+html[data-change-youtube-font="roboto"] :is(
+  ytd-watch-metadata h1,
+  ytd-watch-metadata h1 yt-formatted-string,
+  .ytPlayerOverlayVideoDetailsRendererTitle,
+  .ytVideoTitleHeaderViewModelTitle,
+  .ytShelfHeaderLayoutTitleTypography,
+  #video-title,
+  .yt-lockup-metadata-view-model__title,
+  .ytp-title-link
+) {
+  font-family: "Roboto", "Arial", sans-serif !important;
+  font-variation-settings: normal !important;
+}

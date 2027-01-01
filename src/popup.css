@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; --accent: #ff0033; --fg: #0f0f0f; --muted: #606060; --bg: #fff; --track: #ccc; }
+@media (prefers-color-scheme: dark) { :root { --fg: #f1f1f1; --muted: #aaa; --bg: #212121; --track: #555; } }
+* { box-sizing: border-box; }
+body { margin: 0; width: 280px; padding: 16px; font: 14px/1.4 Roboto, system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+h1 { font-size: 16px; font-weight: 500; margin: 0; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { margin-bottom: 6px; padding: 0; font-size: 12px; color: var(--muted); }
+.row { display: flex; align-items: center; gap: 10px; padding: 6px 0; cursor: pointer; }
+.label { display: block; font-weight: 500; }
+.hint { display: block; font-size: 12px; color: var(--muted); }
+input[type="radio"] { margin: 0; accent-color: var(--accent); cursor: pointer; }
