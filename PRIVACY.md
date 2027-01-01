@@ -1,6 +1,6 @@
 # Privacy policy
 
-Change youtube font does not collect or store any data about you.
+Title Font Chooser for YouTube does not collect or store any data about you.
 
 - Its only permission is `storage`, used to remember which font you chose.
   Chrome keeps that one setting in your browser and syncs it with your other

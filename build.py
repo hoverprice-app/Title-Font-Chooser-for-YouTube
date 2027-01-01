@@ -21,7 +21,7 @@ for target in ('chrome', 'firefox'):
         shutil.copy(ROOT / name, out)
     text = json.dumps(manifest, indent=2, ensure_ascii=False) + '\n'
     (out / 'manifest.json').write_text(text, encoding='utf-8')
-    package = ROOT / 'dist' / f'change-youtube-font-{target}-{manifest["version"]}.zip'
+    package = ROOT / 'dist' / f'title-font-chooser-{target}-{manifest["version"]}.zip'
     with zipfile.ZipFile(package, 'w', zipfile.ZIP_DEFLATED) as z:
         for file in sorted(out.rglob('*')):
             if file.is_file():

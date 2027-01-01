@@ -1,4 +1,4 @@
-# Change youtube font
+# Title Font Chooser for YouTube
 
 A Chrome extension to choose the font for YouTube titles:
 
@@ -10,6 +10,10 @@ Pick one from the toolbar icon; the page updates without a reload. The only
 permission is `storage`, to remember your choice. No analytics and no data
 collection (see [PRIVACY.md](PRIVACY.md)). Runs only on `youtube.com` and
 `youtube-nocookie.com`.
+
+<img src="docs/popup.png" alt="Popup with the three font options" width="280">
+
+Not affiliated with or endorsed by YouTube.
 
 ## Build
 
